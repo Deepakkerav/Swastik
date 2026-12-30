@@ -1,0 +1,3 @@
+import {art} from '../data/categories';
+export default function About(){return <section className="wrap split"><img src={art('⚕️')} alt="Healthcare illustration"/><div><h2>About Swastik</h2><p>Swastik is a homeopathy and wellness store that makes remedies easy to find and order.</p>
+{[['Our mission','Make everyday wellness products accessible, with clear information and fair prices.'],['Our vision','To be a store families trust for thoughtful natural care.'],['Product quality','Every listing states its type and price clearly.'],['Customer satisfaction','Responsive support and a straightforward shopping experience.']].map(([h,t])=><div key={h}><h3>{h}</h3><p>{t}</p></div>)}</div></section>}

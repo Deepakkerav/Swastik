@@ -1,0 +1,2 @@
+import {useCart} from '../context/CartContext';
+export default function Contact(){const{notify}=useCart();return <section className="wrap narrow"><h1>Contact Us</h1><p>Email: care@swastik.example</p><form onSubmit={e=>{e.preventDefault();e.target.reset();notify('Demo: message form submitted, nothing was sent')}}><input required placeholder="Name"/><input required type="email" placeholder="Email"/><textarea required rows="5" placeholder="Message"/><button className="btn">Send message</button></form></section>}

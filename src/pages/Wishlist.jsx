@@ -1,0 +1,2 @@
+import {Link} from 'react-router-dom';import {useWishlist} from '../context/WishlistContext';import {products} from '../data/products';import ProductCard from '../components/ProductCard';
+export default function Wishlist(){const{ids}=useWishlist();return <section className="wrap"><h1>Wishlist</h1>{ids.length?<div className="grid">{products.filter(p=>ids.includes(p.id)).map(p=><ProductCard key={p.id} p={p}/>)}</div>:<p>Nothing saved yet. <Link to="/shop">Find products</Link></p>}</section>}

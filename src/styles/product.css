@@ -1,0 +1,8 @@
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:1.2rem}
+.card{position:relative;border:1px solid #dfeae2;border-radius:14px;overflow:hidden;transition:.25s;background:#fff}.card:hover{transform:translateY(-5px);box-shadow:0 12px 28px #13703f22}
+.body{padding:1rem}.product .body{display:grid;gap:.5rem;text-align:center}
+.cat{display:block;text-align:center;padding:1.5rem;color:var(--t)}.cat span{font-size:3rem}.cat em{color:var(--g);font-style:normal;font-weight:600}
+.badge{position:absolute;top:10px;left:10px;background:#c2410c;color:#fff;padding:0 .6rem;border-radius:20px;font-size:.8rem}.heart{position:absolute;top:8px;right:8px;border-radius:50%;color:#c02647}
+.head{display:flex;justify-content:space-between;align-items:center}.slider{display:grid;grid-auto-flow:column;grid-auto-columns:260px;gap:1.2rem;overflow-x:auto;padding:.5rem 0;scroll-snap-type:x mandatory}.slider>*{scroll-snap-align:start}
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.5rem}
+.qty{display:flex;align-items:center;gap:.8rem;margin:.8rem 0}.row{display:flex;flex-wrap:wrap;align-items:center;gap:1rem;border-bottom:1px solid #dfeae2;padding:.8rem 0}.row img{width:80px;border-radius:8px}.row>a{flex:1}.empty{text-align:center}
